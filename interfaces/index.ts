@@ -36,3 +36,53 @@ export interface Review {
     createdAt: Date;
 }
 
+
+// Interface for the address object
+interface Address {
+    state: string;
+    city: string;
+    country: string;
+}
+
+// Interface for the offers object
+interface Offers {
+    bed: string;
+    shower: string;
+    occupants: string;
+}
+
+// Main interface for a property
+export interface PropertyProps {
+    name: string;
+    address: Address;
+    rating: number;
+    category: string[];
+    price: number;
+    offers: Offers;
+    image: string;
+    discount: string; // empty string if no discount
+}// Interface for the address object
+interface Address {
+    state: string;
+    city: string;
+    country: string;
+}
+
+// Interface for the offers object
+interface Offers {
+    bed: string;
+    shower: string;
+    occupants: string;
+}
+
+// Main interface for a property
+export interface PropertyProps {
+    name: string;
+    address: Address;
+    rating: number;
+    category: string[];
+    price: number;
+    offers: Offers;
+    image: string;
+    discount: string; // empty string if no discount
+}
